@@ -2,8 +2,8 @@
 
 Unity 3D 小遊戲：**接錢幣**。控制 3D 角色在畫面下方左右移動，接住從天上掉下來的金幣（1000 元）、銀幣（100 元）和銅幣（10 元），60 秒內看誰存的錢最多。
 
-- GitHub：＜貼上 GitHub 連結＞
-- YouTube（操作示範影片）：＜貼上 YouTube 連結＞
+- GitHub：https://github.com/Sakuya0417/1151VR-HW7-412262620--
+- YouTube（操作示範影片）：https://youtu.be/qXaHDUeFX2M
 
 ## 1. 專案截圖
 
@@ -36,10 +36,10 @@ Unity 3D 小遊戲：**接錢幣**。控制 3D 角色在畫面下方左右移動
 3. 為了能重複建立場景，寫了編輯器工具 `HW7SceneBuilder.cs`，選單 **HW7 → Build Scene** 即可一鍵建立 Tag、材質、Prefab、角色、地面、UI 與 Director。
 
 ### 3.2 建立 3D 角色
-- 角色以 Unity 內建的 Primitive 組合而成：兩條腿（Cylinder）、身體（Capsule）、頭（Sphere）、兩顆眼睛（Sphere）、兩隻手臂（Cylinder，微微向外張開）。
+- 角色以 Unity 內建的 Primitive 組合而成：鞋子與兩條腿（Sphere / Cylinder）、身體（Capsule）加腰帶、紅圍巾與紅背包、頭（Sphere）加頭髮、眼睛、腮紅、鼻子與微笑，兩隻手臂（Cylinder）舉成 V 字並在末端加上小手（Sphere），像在準備接錢。
 - 根物件 `Player` 掛：
   - **Rigidbody（Is Kinematic）**：由程式控制移動，不受物理力影響；
-  - **BoxCollider（Is Trigger）**：包住整個身體，錢幣碰到身體就算接住；
+  - **BoxCollider（Is Trigger）**：包住整個身體與張開的雙臂，錢幣碰到身體就算接住；
   - `PlayerController.cs`。
 
 ### 3.3 角色控制器 `PlayerController.cs`
